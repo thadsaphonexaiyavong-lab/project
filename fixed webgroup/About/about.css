@@ -1,0 +1,159 @@
+/* ===== Reset & Base Styles ===== */
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #f7f7f7;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.navbar a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.signup-btn {
+  background-color: orange;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background-color: orangered;
+  box-shadow: 0 0 25px orangered;
+  transform: scale(1.20);
+}
+
+/* ===== Yellow Quarter Circle ===== */
+.circle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1000px;
+  height: 1000px;
+  background-color: #ffd336;
+  border-radius: 0 0 1000px 0; /* Quarter shape */
+  transform: translate(-50%, -50%);
+  z-index: -1; /* Behind navbar & content */
+}
+
+/* ===== Members Section ===== */
+.members {
+  margin-top: 100px;
+  margin-bottom:  50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+
+}
+
+.member {
+  text-align: center;
+  max-width: 250px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Top Cartoon Avatar */
+.member .avatar {
+  width: 150px;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Name & Role */
+.member h2 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.member p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+/* Bottom Extra Photo */
+.member .extra-pic {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 10px;
+  object-fit: cover;
+}
+.back-btn-container {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-btn {
+  display: inline-block;
+  background-color: #ffd336;
+  color: black;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 50px; /* pill shape */
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: orange;
+  box-shadow: 0 0 15px orange;
+  transform: scale(1.05);
+}
+
+
+.footer {
+  background-color: #2f2f48;
+  color: white;
+  padding: 30px 20px;
+}
+
+.footer-box {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  text-align: center;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-column {
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-column p {
+  line-height: 1.6;
+  margin: 0;
+}
